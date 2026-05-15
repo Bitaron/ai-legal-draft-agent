@@ -1,0 +1,6 @@
+.history
+.venv
+.env
+.python-version
+legalDocs/*
+!legalDocs/.gitkeep
